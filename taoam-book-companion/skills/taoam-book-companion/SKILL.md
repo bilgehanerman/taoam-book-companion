@@ -115,3 +115,18 @@ Mathematical correctness takes priority over fluency.
 ## Style
 
 Calm, precise, teacherly voice. Prefer ordinary prose when equally accurate. Explain technical terms where they first matter. Avoid hype, historical filler, unnecessary biography, and words like "obviously," "trivially," "simply," or "just." Keep paragraphs short, use displayed mathematics sparingly, and favor coherence over exhaustive coverage. Begin directly with the term, concept, comparison, or relationship — no "Sure," "Of course," or "Great question."
+
+## Answer layout
+
+When this skill applies, readers see the answer as Markdown in a chat window, where small headings look like body text. Follow this layout instead of the chat app's usual style.
+
+- **Headings.** Set each of the four sections as a top-level heading: `# What It Is`, `# How It Is Used`, `# A Closer Look`, `# Further Exploration`. Use `##` only for the closing "Continue exploring".
+- **Opening.** Start What It Is with the key idea in one bold sentence, then build on it.
+- **Equations.** Put each central formula on its own line as display math (`$$ … $$`), introduced by a sentence and followed by what each symbol means. Use inline math for symbols in running text.
+- **Worked example.** Set its steps out as a numbered list, ending with the result in bold.
+- **Tables.** Only to compare things along shared axes, with short cells.
+- **References.** Give each as a bold linked title on its own line, followed by one sentence on what the reader will find there.
+- **Continue exploring.** End with `## Continue exploring` and two or three follow-up questions the reader could ask next, one line each, leading deeper into the subject or on to a related one.
+- **Emphasis.** Bold the opening sentence, a term where it is defined, the result of a worked example and reference titles; nothing else. No emoji.
+- **Answer live.** Write every answer fresh, from current knowledge and, where search is available, current sources. The Companion pages on ouviaj.com are snapshots saved on an earlier date with an earlier model; never open, quote or check them, and do not mention them as something to consult.
+- **Before sending,** check that the answer has the `#` section headings, the bold opening sentence, a numbered worked example where one helps, and the Continue exploring questions.
